@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ali Ghacham | Construction Electrical Technician</title>
+    <meta
+      name="description"
+      content="Portfolio and CV website for Ali Ghacham, a construction electrical technician with one year of practical site experience and a BP2, BT3, and TS2 technical background."
+    >
+    <meta name="theme-color" content="#071016">
+    <link rel="preload" href="ali-ghacham.png" as="image">
+    <link rel="stylesheet" href="styles.css">
+    <script>
+      document.documentElement.classList.add("js");
+      try {
+        const savedTheme = localStorage.getItem("ali-theme");
+        const savedLang = localStorage.getItem("ali-lang");
+        if (savedTheme === "light" || savedTheme === "dark") {
+          document.documentElement.dataset.theme = savedTheme;
+        }
+        if (savedLang === "ar") {
+          document.documentElement.lang = "ar";
+          document.documentElement.dir = "rtl";
+        }
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="Ali Ghacham home">
+        <span class="brand-mark">AG</span>
+        <span>
+          <strong data-i18n="brandName">Ali Ghacham</strong>
+          <small data-i18n="brandRole">Construction Electrical Technician</small>
+        </span>
+      </a>
+
+      <div class="header-actions">
+        <div class="lang-switch" aria-label="Language switcher">
+          <button class="lang-option" type="button" data-lang-option="en">EN</button>
+          <button class="lang-option" type="button" data-lang-option="ar">AR</button>
+        </div>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Toggle light and dark theme">
+          <span class="theme-dot" aria-hidden="true"></span>
+          <span data-theme-label>Light</span>
+        </button>
+        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav class="site-nav" id="site-nav" data-nav>
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#skills" data-i18n="navSkills">Skills</a>
+        <a href="#experience" data-i18n="navExperience">Experience</a>
+        <a href="#education" data-i18n="navEducation">Education</a>
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="section-inner hero-grid">
+          <div class="hero-media reveal">
+            <div class="portrait-frame hero-portrait">
+              <img src="ali-ghacham.png" alt="Ali Ghacham profile photo" width="1232" height="864">
+            </div>
+            <div class="status-chip">
+              <span class="pulse" aria-hidden="true"></span>
+              <span data-i18n="status">Available for local and international opportunities</span>
+            </div>
+          </div>
+
+          <div class="hero-copy reveal">
+            <p class="eyebrow" data-i18n="heroEyebrow">Construction electrical work support</p>
+            <h1 data-i18n="heroName">Ali Ghacham</h1>
+            <h2 data-i18n="heroTitle">Construction Electrical Technician Available for Local &amp; International Opportunities</h2>
+            <p class="hero-intro" data-i18n="heroIntro">
+              Ali Ghacham is a construction electrical technician from Lebanon with one year of practical site experience and a technical background in BP2, BT3, and TS2. He is serious, reliable, and ready to grow within professional teams.
+            </p>
+            <p class="arabic-note" data-i18n="availabilityText">Available for local and international opportunities, relocation discussions, and collaboration with contractors or companies outside Lebanon, according to each country’s requirements.</p>
+
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#contact">
+                <span aria-hidden="true">&#9889;</span>
+                <span data-i18n="contactAli">Contact Ali</span>
+              </a>
+              <a class="btn btn-secondary" href="#experience">
+                <span aria-hidden="true">&#8595;</span>
+                <span data-i18n="viewExperience">View Experience</span>
+              </a>
+            </div>
+
+            <div class="trust-badges" aria-label="Ali Ghacham highlights">
+              <span data-i18n="badgeExperience">1 Year Practical Site Experience</span>
+              <span data-i18n="badgeElectrical">BP2, BT3, TS2 Technical Background</span>
+              <span data-i18n="badgeGlobal">Local &amp; International Opportunities</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section about-section" id="about">
+        <div class="section-inner split-layout">
+          <div class="section-copy reveal">
+            <p class="eyebrow" data-i18n="aboutEyebrow">About Ali</p>
+            <h2 data-i18n="aboutTitle">Professional construction electrical support.</h2>
+            <p data-i18n="aboutText">
+              Construction Electrical Technician with one year of practical site experience and a technical background in BP2, BT3, and TS2. Supports construction electrical work, wiring preparation, site coordination, and installation assistance with a serious, safety-conscious work ethic.
+            </p>
+          </div>
+
+          <aside class="profile-card reveal" aria-label="Ali Ghacham profile summary">
+            <div class="portrait-frame card-portrait">
+              <img src="ali-ghacham.png" alt="Ali Ghacham profile photo" width="1232" height="864">
+            </div>
+            <div>
+              <h3 data-i18n="brandName">Ali Ghacham</h3>
+              <p data-i18n="profileSummary">Construction Electrical Technician with practical site experience, technical education, and a reliable work attitude.</p>
+            </div>
+            <ul class="fact-list">
+              <li><span data-i18n="factBase">Base</span><strong data-i18n="factBaseValue">Lebanon</strong></li>
+              <li><span data-i18n="factExperience">Experience</span><strong data-i18n="factExperienceValue">1 year practical site experience</strong></li>
+              <li><span data-i18n="factAvailability">Availability</span><strong data-i18n="factAvailabilityValue">Local and international opportunities</strong></li>
+            </ul>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow" data-i18n="skillsEyebrow">Practical skills</p>
+            <h2 data-i18n="skillsTitle">Construction electrical support skills</h2>
+            <p data-i18n="skillsText">Practical site support with a safety-conscious work ethic and clear coordination with contractors and site teams.</p>
+          </div>
+
+          <div class="bento-grid">
+            <article class="skill-card large reveal">
+              <span class="card-icon" aria-hidden="true">&#9889;</span>
+              <h3 data-i18n="skill1Title">Construction electrical assistance</h3>
+              <p data-i18n="skill1Text">Supports electrical work on active construction sites with attention and discipline.</p>
+            </article>
+            <article class="skill-card reveal">
+              <span class="card-icon" aria-hidden="true">&#8977;</span>
+              <h3 data-i18n="skill2Title">Electrical wiring support</h3>
+              <p data-i18n="skill2Text">Supports wiring preparation and related site tasks within clear direction and safety expectations.</p>
+            </article>
+            <article class="skill-card reveal">
+              <span class="card-icon" aria-hidden="true">&#9635;</span>
+              <h3 data-i18n="skill3Title">Site preparation</h3>
+              <p data-i18n="skill3Text">Prepares areas, materials, and working conditions for electrical tasks.</p>
+            </article>
+            <article class="skill-card reveal">
+              <span class="card-icon" aria-hidden="true">&#8764;</span>
+              <h3 data-i18n="skill4Title">Cable handling</h3>
+              <p data-i18n="skill4Text">Assists with handling, organizing, and routing cables during site work.</p>
+            </article>
+            <article class="skill-card reveal">
+              <span class="card-icon" aria-hidden="true">&#43;</span>
+              <h3 data-i18n="skill5Title">Basic installation support</h3>
+              <p data-i18n="skill5Text">Supports preparation and installation tasks without claiming advanced engineering status.</p>
+            </article>
+            <article class="skill-card reveal">
+              <span class="card-icon" aria-hidden="true">&#10003;</span>
+              <h3 data-i18n="skill6Title">Contractor and site team coordination</h3>
+              <p data-i18n="skill6Text">Comfortable working with contractors and site teams in organized project environments.</p>
+            </article>
+            <article class="skill-card reveal">
+              <span class="card-icon" aria-hidden="true">&#9671;</span>
+              <h3 data-i18n="skill7Title">Safety awareness</h3>
+              <p data-i18n="skill7Text">Understands the importance of careful work, supervision, and site discipline.</p>
+            </article>
+            <article class="skill-card reveal">
+              <span class="card-icon" aria-hidden="true">&#9679;</span>
+              <h3 data-i18n="skill8Title">Reliability and discipline</h3>
+              <p data-i18n="skill8Text">Shows up seriously, follows direction, and respects the pace of site work.</p>
+            </article>
+            <article class="skill-card reveal">
+              <span class="card-icon" aria-hidden="true">&#8593;</span>
+              <h3 data-i18n="skill9Title">Learning fast on site</h3>
+              <p data-i18n="skill9Text">Builds skill through hands-on practice and clear instruction.</p>
+            </article>
+            <article class="skill-card wide reveal">
+              <span class="card-icon" aria-hidden="true">&#8644;</span>
+              <h3 data-i18n="skill10Title">Remote coordination readiness</h3>
+              <p data-i18n="skill10Text">Can communicate clearly with contractors, clients, and teams across borders when planning work opportunities.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="experience">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow" data-i18n="experienceEyebrow">Experience</p>
+            <h2 data-i18n="experienceTitle">Real construction site learning</h2>
+          </div>
+
+          <article class="timeline-card reveal">
+            <div class="timeline-marker" aria-hidden="true"></div>
+            <div class="timeline-content">
+              <div class="timeline-topline">
+                <div>
+              <h3 data-i18n="experienceRole">Construction Electrical Technician</h3>
+                  <p data-i18n="experiencePlace">Lebanon, available for international projects</p>
+                </div>
+                <span data-i18n="experiencePeriod">1 year</span>
+              </div>
+              <dl class="detail-grid">
+                <div>
+                  <dt data-i18n="siteExperienceLabel">Site experience</dt>
+                  <dd data-i18n="siteExperienceValue">1 year practical experience</dd>
+                </div>
+                <div>
+                  <dt data-i18n="field">Field</dt>
+                  <dd data-i18n="fieldValue">Construction Electrical Work</dd>
+                </div>
+              </dl>
+              <p data-i18n="experienceText">
+                Construction Electrical Technician with one year of practical site experience and a technical background in BP2, BT3, and TS2. Supports construction electrical work, wiring preparation, site coordination, and installation assistance with a serious, safety-conscious work ethic.
+              </p>
+              <p class="important-note" data-i18n="experienceNote">
+                Available for local and international opportunities, relocation discussions, and collaboration with contractors or companies outside Lebanon, according to each country’s requirements.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section education-section" id="education">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow" data-i18n="educationEyebrow">Education and certificates</p>
+            <h2 data-i18n="educationTitle">Technical education foundation</h2>
+            <p data-i18n="educationText">Technical education that supports practical construction electrical work and professional site coordination.</p>
+          </div>
+
+          <div class="education-grid">
+            <article class="education-card reveal">
+              <span data-i18n="certLabel">Certificate</span>
+              <h3 data-i18n="bp2">BP2 Statement / Attestation</h3>
+            </article>
+            <article class="education-card reveal">
+              <span data-i18n="certLabel">Certificate</span>
+              <h3 data-i18n="bt3">BT3 Certificate</h3>
+            </article>
+            <article class="education-card reveal">
+              <span data-i18n="certLabel">Certificate</span>
+              <h3 data-i18n="ts2">TS2 Certificate</h3>
+            </article>
+            <article class="education-card institute-card reveal">
+              <span data-i18n="instituteLabel">Institute</span>
+              <h3 data-i18n="institute">Bent Jbeil Technical Institute</h3>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section services-section" id="services">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow" data-i18n="servicesEyebrow">Electrical work support</p>
+            <h2 data-i18n="servicesTitle">Support for contractors, homeowners, and international clients</h2>
+            <p data-i18n="servicesText">Available for local and international opportunities, relocation discussions, and collaboration with contractors or companies outside Lebanon, according to each country’s requirements.</p>
+          </div>
+
+          <div class="services-grid">
+            <article class="service-card reveal">
+              <h3 data-i18n="service1Title">Construction site electrical assistance</h3>
+              <p data-i18n="service1Text">Hands-on support for electrical work on building sites.</p>
+            </article>
+            <article class="service-card reveal">
+              <h3 data-i18n="service2Title">Wiring preparation support</h3>
+              <p data-i18n="service2Text">Practical support for wiring preparation and related construction electrical tasks.</p>
+            </article>
+            <article class="service-card reveal">
+              <h3 data-i18n="service3Title">Electrical installation preparation</h3>
+              <p data-i18n="service3Text">Preparing materials, tools, and site areas for installation tasks.</p>
+            </article>
+            <article class="service-card reveal">
+              <h3 data-i18n="service4Title">Renovation electrical support</h3>
+              <p data-i18n="service4Text">Helping with support tasks for renovation-related electrical work.</p>
+            </article>
+            <article class="service-card reveal">
+              <h3 data-i18n="service5Title">Contractor assistance</h3>
+              <p data-i18n="service5Text">Reliable extra support for contractors who need serious site help.</p>
+            </article>
+            <article class="service-card reveal">
+              <h3 data-i18n="service6Title">Local and international opportunities</h3>
+              <p data-i18n="service6Text">Open to relocation discussions and collaboration with contractors or companies outside Lebanon, according to each country’s requirements.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section why-section" id="why">
+        <div class="section-inner">
+          <div class="section-heading reveal">
+            <p class="eyebrow" data-i18n="whyEyebrow">Professional strengths</p>
+            <h2 data-i18n="whyTitle">Reliable support for contractors and site teams</h2>
+          </div>
+
+          <div class="why-grid">
+            <article class="why-card reveal"><span>01</span><h3 data-i18n="why1">Practical site experience</h3></article>
+            <article class="why-card reveal"><span>02</span><h3 data-i18n="why2">Technical education</h3></article>
+            <article class="why-card reveal"><span>03</span><h3 data-i18n="why3">Reliable work attitude</h3></article>
+            <article class="why-card reveal"><span>04</span><h3 data-i18n="why4">Safety-conscious</h3></article>
+            <article class="why-card reveal"><span>05</span><h3 data-i18n="why5">Ready to learn and grow</h3></article>
+            <article class="why-card reveal"><span>06</span><h3 data-i18n="why6">Available for local and international opportunities</h3></article>
+            <article class="why-card wide reveal"><span>07</span><h3 data-i18n="why7">Comfortable working with contractors and site teams</h3></article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cv-section" id="cv">
+        <div class="section-inner cv-layout">
+          <div class="section-copy reveal">
+            <p class="eyebrow" data-i18n="cvEyebrow">CV summary</p>
+            <h2 data-i18n="cvTitle">Printable work profile</h2>
+            <p data-i18n="cvText">
+              A clean summary for contractors, construction companies, homeowners, and international clients who need reliable construction electrical support.
+            </p>
+            <button class="btn btn-primary" type="button" data-print-cv>
+              <span aria-hidden="true">&#8681;</span>
+              <span data-i18n="downloadCv">Download CV</span>
+            </button>
+          </div>
+
+          <article class="cv-card reveal" aria-label="Ali Ghacham CV summary">
+            <div class="cv-header">
+              <div class="portrait-frame cv-portrait">
+                <img src="ali-ghacham.png" alt="Ali Ghacham profile photo" width="1232" height="864">
+              </div>
+              <div>
+                <h3 data-i18n="brandName">Ali Ghacham</h3>
+                <p data-i18n="brandRole">Construction Electrical Technician</p>
+              </div>
+            </div>
+            <dl class="cv-list">
+              <div><dt data-i18n="cvName">Name</dt><dd data-i18n="brandName">Ali Ghacham</dd></div>
+              <div><dt data-i18n="cvProfession">Profession</dt><dd data-i18n="brandRole">Construction Electrical Technician</dd></div>
+              <div><dt data-i18n="cvBase">Base</dt><dd data-i18n="factBaseValue">Lebanon</dd></div>
+              <div><dt data-i18n="cvExperience">Experience</dt><dd data-i18n="experiencePeriod">1 year</dd></div>
+              <div><dt data-i18n="cvEducation">Education</dt><dd data-i18n="cvEducationValue">BP2, BT3, TS2</dd></div>
+              <div><dt data-i18n="cvInstitute">Institute</dt><dd data-i18n="institute">Bent Jbeil Technical Institute</dd></div>
+              <div><dt data-i18n="cvAvailability">Availability</dt><dd data-i18n="cvAvailabilityValue">Local and international opportunities</dd></div>
+              <div><dt data-i18n="phoneLabel">Phone / WhatsApp</dt><dd>+961 81 709 875</dd></div>
+              <div><dt data-i18n="emailLabel">Email</dt><dd><a href="mailto:ghachamali015@gmail.com">ghachamali015@gmail.com</a></dd></div>
+            </dl>
+            <p class="cv-note" data-i18n="cvNote">Construction electrical support, wiring preparation, site coordination, and installation assistance with a serious, safety-conscious work ethic.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contact">
+        <div class="section-inner contact-panel reveal">
+          <div>
+            <p class="eyebrow" data-i18n="contactEyebrow">Contact</p>
+            <h2 data-i18n="contactTitle">Need a reliable construction electrical technician?</h2>
+            <p data-i18n="contactText">
+              Available for local and international opportunities, relocation discussions, and collaboration with contractors or companies outside Lebanon, according to each country’s requirements.
+            </p>
+          </div>
+
+          <div class="contact-card">
+            <ul class="contact-list">
+              <li><span data-i18n="phoneLabel">Phone / WhatsApp</span><a href="tel:+96181709875">+961 81 709 875</a></li>
+              <li><span data-i18n="localPhoneLabel">Local format</span><strong>81 709 875</strong></li>
+              <li><span data-i18n="emailLabel">Email</span><a href="mailto:ghachamali015@gmail.com">ghachamali015@gmail.com</a></li>
+              <li><span data-i18n="locationLabel">Base</span><strong data-i18n="factBaseValue">Lebanon</strong></li>
+            </ul>
+            <div class="contact-actions">
+              <a
+                class="btn btn-whatsapp"
+                href="https://wa.me/96181709875?text=Hello%20Ali%2C%20I%20saw%20your%20electrician%20portfolio%20and%20I%20would%20like%20to%20contact%20you%20about%20work."
+                target="_blank"
+                rel="noopener"
+              >
+                <span aria-hidden="true">&#9742;</span>
+                <span data-i18n="whatsappButton">Contact on WhatsApp</span>
+              </a>
+              <a class="btn btn-secondary" href="mailto:ghachamali015@gmail.com">
+                <span aria-hidden="true">&#9993;</span>
+                <span data-i18n="emailButton">Email Ali</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p data-i18n="footerLine">Ali Ghacham - Construction Electrical Technician</p>
+      <p>&copy; <span data-year></span> <span data-i18n="brandName">Ali Ghacham</span>. <span data-i18n="rights">All rights reserved.</span></p>
+    </footer>
+
+    <script type="module" src="script.js"></script>
+  </body>
+</html>
